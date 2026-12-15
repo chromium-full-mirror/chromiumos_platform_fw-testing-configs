@@ -1063,7 +1063,7 @@
     "chrome_usbpd": false,
     "clear_dev_on_rec": false,
     "cr50_capability": [],
-    "custom_max_tpm_init_us": 0,
+    "custom_max_tpm_init_us": 250000,
     "custom_usb_enable_pins": [
       {
         "ioex": false,
@@ -1124,7 +1124,7 @@
         "chrome_usbpd": false,
         "clear_dev_on_rec": false,
         "cr50_capability": [],
-        "custom_max_tpm_init_us": 0,
+        "custom_max_tpm_init_us": 250000,
         "custom_usb_enable_pins": [],
         "delay_powerinfo_stable": 0,
         "delay_reboot_to_ping": 260,
@@ -1210,7 +1210,7 @@
         "chrome_usbpd": false,
         "clear_dev_on_rec": false,
         "cr50_capability": [],
-        "custom_max_tpm_init_us": 0,
+        "custom_max_tpm_init_us": 250000,
         "custom_usb_enable_pins": [
           {
             "ioex": false,
@@ -1300,7 +1300,7 @@
         "chrome_usbpd": false,
         "clear_dev_on_rec": false,
         "cr50_capability": [],
-        "custom_max_tpm_init_us": 0,
+        "custom_max_tpm_init_us": 250000,
         "custom_usb_enable_pins": [
           {
             "ioex": false,
@@ -1390,7 +1390,7 @@
         "chrome_usbpd": false,
         "clear_dev_on_rec": false,
         "cr50_capability": [],
-        "custom_max_tpm_init_us": 0,
+        "custom_max_tpm_init_us": 250000,
         "custom_usb_enable_pins": [
           {
             "ioex": false,
@@ -1480,7 +1480,7 @@
         "chrome_usbpd": false,
         "clear_dev_on_rec": false,
         "cr50_capability": [],
-        "custom_max_tpm_init_us": 0,
+        "custom_max_tpm_init_us": 250000,
         "custom_usb_enable_pins": [
           {
             "ioex": false,
@@ -1570,7 +1570,7 @@
         "chrome_usbpd": false,
         "clear_dev_on_rec": false,
         "cr50_capability": [],
-        "custom_max_tpm_init_us": 0,
+        "custom_max_tpm_init_us": 250000,
         "custom_usb_enable_pins": [],
         "delay_powerinfo_stable": 0,
         "delay_reboot_to_ping": 260,
@@ -1656,7 +1656,7 @@
         "chrome_usbpd": false,
         "clear_dev_on_rec": false,
         "cr50_capability": [],
-        "custom_max_tpm_init_us": 0,
+        "custom_max_tpm_init_us": 250000,
         "custom_usb_enable_pins": [
           {
             "ioex": false,
