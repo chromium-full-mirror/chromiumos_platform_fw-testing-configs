@@ -142,6 +142,9 @@
     "pirrha": {
       "ec_watchdog_period": 6.5
     },
+    "pujjo1e": {
+      "white_screen_power_press_time": 1.666
+    },
     "pujjocento": {
       "custom_usb_enable_pins": [
         {
