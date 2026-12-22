@@ -19,7 +19,8 @@
     "rdd_leakage": false,
     "rdd_off_in_g3": false,
     "rdd_use_ccd_mode": false,
-    "wp_on_in_g3": false
+    "wp_on_in_g3": false,
+    "wpsw_cur_requires_reboot": false
   },
   "cr50_capability.DOC": "List of capabilities of the CR50",
   "custom_max_tpm_init_us": 0,

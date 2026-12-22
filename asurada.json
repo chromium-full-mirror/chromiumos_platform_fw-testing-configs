@@ -1,5 +1,8 @@
 {
   "ac_on_can_wake_ap_from_ulp": false,
+  "cr50_capability": {
+    "wpsw_cur_requires_reboot": true
+  },
   "custom_max_tpm_init_us": 240000,
   "ec_capability": {
     "arm": true,
